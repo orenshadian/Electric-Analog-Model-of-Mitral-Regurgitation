@@ -2,7 +2,7 @@
 
 A closed-loop circuit model of the circulatory system, used to simulate how mitral regurgitation (MR) affects pressures, volumes, and flows. In MR, the mitral valve does not close completely, so blood flows backward from the left ventricle into the left atrium.
 
-**[Read the full write-up (PDF)](Mitral_Regurgitation_Circuit_Model.pdf)**
+**[Read the full write-up (PDF)](Mitral%20Regurgitation%20Circuit%20Model.pdf)**
 
 ![Circuit model](mr_circuit.png)
 
@@ -26,7 +26,7 @@ The full write-up covers the derivation, equations, and assumptions.
 
 In severe MR, less blood reaches the body and pressure rises in the left atrium, yet ejection fraction increases, which makes the heart look healthier than it is.
 
-![Results](Effect_of_leak_size.png)
+![Results](Effect%20of%20leak%20size.png)
 
 ## Run it
 
